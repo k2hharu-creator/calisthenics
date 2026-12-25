@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>칼리스데니스 트래커</title>
-<meta name="claude:search" content="요일별 맨몸 운동을 체크하고 기록하는 칼리스데니스 트래커. 월~일 코스 체크리스트, 관절 모델 애니메이션 동작 가이드, 일일·주간·월간·연간 통계, 요일별 코스를 동작 그림과 함께 따라 하는 전체화면 타이머, 토요일 40/20 서킷, 세트 휴식 타이머가 있는 어두운 모바일 화면. Calisthenics workout tracker, habit log, interval timer.">
-<meta property="og:title" content="칼리스데니스 트래커">
+<title>칼리스데닉스 트래커</title>
+<meta name="claude:search" content="요일별 맨몸 운동을 체크하고 기록하는 칼리스데닉스 트래커. 월~일 코스 체크리스트, 관절 모델 애니메이션 동작 가이드, 일일·주간·월간·연간 통계, 요일별 코스를 동작 그림과 함께 따라 하는 전체화면 타이머, 토요일 40/20 서킷, 세트 휴식 타이머가 있는 어두운 모바일 화면. Calisthenics workout tracker, habit log, interval timer.">
+<meta property="og:title" content="칼리스데닉스 트래커">
 <meta property="og:description" content="그림 보며 따라 하는 요일별 맨몸 운동">
 <meta property="og:image" content="https://k2hharu-creator.github.io/calisthenics/icon-512.png">
 <meta property="og:url" content="https://k2hharu-creator.github.io/calisthenics/">
 <meta property="og:type" content="website">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="칼리스데니스">
+<meta name="apple-mobile-web-app-title" content="칼리스데닉스">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#020617">
@@ -104,7 +104,7 @@ footer{font-size:13px;color:var(--ink2);padding:18px 2px}
 </style>
 </head>
 <body>
-<div class="top"><div class="ttl"><div><h1>칼리스데니스 데일리 트래커</h1><p id="dateTop"></p></div><p class="stk">연속 <b id="streakTop">0</b>일</p></div><nav role="tablist" aria-label="화면"><button role="tab" data-tab="workout" aria-selected="true">운동</button><button role="tab" data-tab="course" aria-selected="false">코스</button><button role="tab" data-tab="stats" aria-selected="false">통계</button><button role="tab" data-tab="timer" aria-selected="false">타이머</button></nav></div>
+<div class="top"><div class="ttl"><div><h1>칼리스데닉스 데일리 트래커</h1><p id="dateTop"></p></div><p class="stk">연속 <b id="streakTop">0</b>일</p></div><nav role="tablist" aria-label="화면"><button role="tab" data-tab="workout" aria-selected="true">운동</button><button role="tab" data-tab="course" aria-selected="false">코스</button><button role="tab" data-tab="stats" aria-selected="false">통계</button><button role="tab" data-tab="timer" aria-selected="false">타이머</button></nav></div>
 <main>
 <div id="p-workout" class="pan"><div id="strip"></div><div id="courses" class="vp"><div class="hand"><h3>미리보기 화면입니다</h3><p>이 화면에서는 앱이 실행되지 않습니다. 사파리나 크롬 같은 브라우저에서 웹 주소로 열어 주세요.</p></div></div></div>
 <div id="p-course" class="pan" hidden><div class="seg days" id="wkNav"></div><ol id="week" class="vp"></ol></div>
@@ -523,7 +523,7 @@ function streak(){let d=parse(today),n=0;if(!OK(today))d=addD(d,-1);while(OK(ymd
 function best(){const ks=Object.keys(H).filter(OK).sort();let b=0,n=0,p=null;for(const k of ks){n=p&&ymd(addD(parse(p),1))===k?n+1:1;b=Math.max(b,n);p=k}return b}
 
 /* ===== 7. 화면 ===== */
-const VER='Rev2 (발행일 2026-12-25)';
+const VER='Rev3 (발행일 2026-12-25)';
 const OWN=isSecureContext&&location.protocol.startsWith('http')&&!/claude/.test(location.hostname)&&self===top,CANINST=OWN&&!(navigator.standalone||matchMedia('(display-mode: standalone)').matches);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let today=ymd(new Date()),sel=dow(new Date()),statDay=today,calY,calM,yearY;
@@ -774,7 +774,7 @@ const S={
  top:(ic,x,w)=>SCN(bar(3,ic,x,w)+page),
  bottom:(ic,x,w)=>SCN(bar(63,ic,x,w)+pageT),
  menu:(t)=>SCN(`<g fill="#334155"><rect x="14" y="11" width="122" height="20" rx="6"/><rect x="14" y="66" width="122" height="20" rx="6"/></g><rect x="10" y="35" width="130" height="27" rx="8" fill="#FB923C" fill-opacity=".22" stroke="#FB923C" stroke-width="2.500"/>${T9(20,52.500,t,'start','#fff',11)}<g color="#fff">${ICO.plus(126,48.500,.75)}</g>`),
- add:(t)=>SCN(`${ICO.app(32,56,1.150)}${T9(56,55,'칼리스데니스','start','#E2E8F0',11)}<rect x="56" y="62" width="60" height="6" rx="3" fill="#334155"/><rect x="100" y="9" width="42" height="24" rx="12" fill="#FB923C" fill-opacity=".22" stroke="#FB923C" stroke-width="2.500"/>${T9(121,25,t,'middle','#fff',11)}`),
+ add:(t)=>SCN(`${ICO.app(32,56,1.150)}${T9(56,55,'칼리스데닉스','start','#E2E8F0',11)}<rect x="56" y="62" width="60" height="6" rx="3" fill="#334155"/><rect x="100" y="9" width="42" height="24" rx="12" fill="#FB923C" fill-opacity=".22" stroke="#FB923C" stroke-width="2.500"/>${T9(121,25,t,'middle','#fff',11)}`),
  home:()=>SCN(`<g fill="#334155"><rect x="16" y="14" width="26" height="26" rx="7"/><rect x="62" y="14" width="26" height="26" rx="7"/><rect x="108" y="14" width="26" height="26" rx="7"/><rect x="16" y="52" width="26" height="26" rx="7"/><rect x="108" y="52" width="26" height="26" rx="7"/></g>${HOT(75,65,22)}${ICO.app(75,65,1)}`)
 };
 const icoIn=n=>`<i class="ik"><svg viewBox="-13 -14 26 28">${ICO[n](0,0,1)}</svg></i>`;
@@ -800,7 +800,7 @@ const stepsHTML=k=>GUIDE[k][1].map(([p,t],i)=>`<li>${p}<div><em>${i+1}</em><p>${
  $('#iGo').onclick=()=>{if(kk)location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.href);else if(prompt){prompt.prompt();prompt=null;show()}};
  $('#iNo').onclick=()=>{box.hidden=true;try{localStorage.setItem('cal_inst','1')}catch(e){}}}
 /* 홈 화면 설치용 manifest + (선택) 같은 폴더에 sw.js가 있으면 오프라인 캐시 등록 */
-if(location.protocol.startsWith('http')){if(!$('link[rel=manifest]'))try{const m={name:'칼리스데니스 트래커',short_name:'칼리스데니스',display:'standalone',start_url:location.href.split('#')[0],background_color:'#020617',theme_color:'#020617',icons:[{src:$('link[rel=apple-touch-icon]').href,sizes:'180x180',type:'image/png'}]};
+if(location.protocol.startsWith('http')){if(!$('link[rel=manifest]'))try{const m={name:'칼리스데닉스 트래커',short_name:'칼리스데닉스',display:'standalone',start_url:location.href.split('#')[0],background_color:'#020617',theme_color:'#020617',icons:[{src:$('link[rel=apple-touch-icon]').href,sizes:'180x180',type:'image/png'}]};
   const l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m));document.head.append(l)}catch(e){}
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage({cache:location.href.split('#')[0]})).catch(()=>{})}
 
