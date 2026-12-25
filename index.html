@@ -91,7 +91,7 @@ input[type=range]{width:100%;height:36px;accent-color:var(--acc);display:block}
 dl div{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}dt{color:var(--ink2)}
 .days button{flex:1 1 0;padding:6px 0}#tInfo{margin-bottom:10px}
 #play{background:var(--card);border-radius:20px;padding:10px 12px 14px}.ph{display:flex;align-items:center;gap:8px;margin-bottom:8px;min-height:44px}.ph span{flex:1;font-size:15px;color:var(--ink2);font-weight:600}.ph button{min-height:44px;padding:0 14px;border-radius:11px;border:1.5px solid var(--line);font-size:15px;font-weight:600}
-#cv2{display:block;width:100%;height:min(58vw,270px)}#tCue{position:absolute;left:10px;right:10px;bottom:10px;background:var(--soft);border-radius:11px;padding:8px 12px;font-size:15px;line-height:1.4;pointer-events:none}#play:not(.full) #tCue span{display:none}#play:not(.full) #tCue{padding:4px 12px;bottom:6px}#tCue b{color:var(--acc);margin-right:8px}.tx{text-align:center;padding:12px 4px 4px}#tName{font-size:25px;font-weight:800;line-height:1.25}#tSub{font-size:16px;color:var(--ink2);min-height:24px}#tAmt{font-size:40px;font-weight:800;line-height:1.2;color:var(--right)}
+#cv2{display:block;width:100%;height:min(58vw,270px)}.full #cv2{touch-action:none;cursor:grab}#tHint{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:14px;color:var(--ink2);pointer-events:none}#tCue{position:absolute;left:10px;right:10px;bottom:10px;background:var(--soft);border-radius:11px;padding:8px 12px;font-size:15px;line-height:1.4;pointer-events:none}#play:not(.full) #tCue span{display:none}#play:not(.full) #tCue{padding:4px 12px;bottom:6px}#tCue b{color:var(--acc);margin-right:8px}.tx{text-align:center;padding:12px 4px 4px}#tName{font-size:25px;font-weight:800;line-height:1.25}#tSub{font-size:16px;color:var(--ink2);min-height:24px}#tAmt{font-size:40px;font-weight:800;line-height:1.2;color:var(--right)}
 #tNum{font-size:clamp(64px,21vw,104px);font-weight:800;line-height:1.08;letter-spacing:-.04em}#tNum.sm{font-size:34px;letter-spacing:0;color:var(--ink2);font-weight:600}.work #tNum:not(.sm){color:var(--right)}.fin #tName{color:var(--acc)}
 #tBarW{height:8px;border-radius:4px;background:var(--line);margin:8px 0 12px;overflow:hidden}#tBar{height:100%;background:var(--acc)}.work #tBar{background:var(--right)}
 .tb{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}.tb button{margin:0;padding:10px 4px;min-height:54px;white-space:nowrap;font-size:17px}.tb button:disabled{opacity:.35}.chk{display:flex;gap:10px;align-items:center;min-height:48px}.chk input{width:22px;height:22px;accent-color:var(--acc)}
@@ -128,12 +128,12 @@ footer{font-size:13px;color:var(--ink2);padding:18px 2px}
   <div class="seg days" id="sOpt"><button data-v="60">60초</button><button data-v="90">90초</button><button data-v="120">120초</button></div>
   <div id="slot"><section id="play" aria-label="운동 진행">
     <div class="ph"><span id="tRem"></span><button id="tAlt">다른 동작</button><button id="tMax">크게</button><button id="tMin" hidden>작게</button></div>
-    <div class="stage"><canvas id="cv2" role="img" aria-label="지금 할 동작 애니메이션"></canvas><div class="cap"><b id="tPh"></b><span id="tBr"></span></div><p id="tCue" hidden></p></div>
+    <div class="stage"><canvas id="cv2" role="img" aria-label="지금 할 동작 애니메이션"></canvas><div class="cap"><b id="tPh"></b><span id="tBr"></span></div><p id="tHint" hidden>↔ 그림을 밀면 돌려 볼 수 있어요</p><p id="tCue" hidden></p></div>
     <div class="tx"><p id="tName"></p><p id="tSub"></p><p id="tAmt"></p><p id="tNum" role="timer"></p><div id="tBarW"><div id="tBar"></div></div></div>
     <div class="tb"><button class="fill" id="tGo">시작</button><button class="line" id="tSkip">건너뛰기</button><button class="line" id="tReset">처음으로</button></div>
   </section></div><p class="nx">↑ 위로 밀면 소리 · 사용법</p></div>
   <div class="page"><div class="card"><h2>사용법</h2><p class="sub" id="tInfo"></p><label class="chk"><input type="checkbox" id="snd" checked>신호음 켜기</label>
-  <p class="sub">횟수로 하는 운동은 세트를 마친 뒤 「세트 완료」를 누르면 휴식이 시작됩니다.</p><p class="sub">그림을 누르면 멈추거나 다시 움직입니다.</p><p class="sub">폰이 무음이거나 미디어 음량이 0이면 신호음이 들리지 않을 수 있습니다.</p></div></div>
+  <p class="sub">횟수로 하는 운동은 세트를 마친 뒤 「세트 완료」를 누르면 휴식이 시작됩니다.</p><p class="sub">운동 중 전체화면에서 그림을 밀면 원하는 방향으로 돌려 볼 수 있습니다. 짧게 누르면 멈추거나 다시 움직입니다.</p><p class="sub">폰이 무음이거나 미디어 음량이 0이면 신호음이 들리지 않을 수 있습니다.</p></div></div>
   </div>
 </div>
 </main>
@@ -523,7 +523,7 @@ function streak(){let d=parse(today),n=0;if(!OK(today))d=addD(d,-1);while(OK(ymd
 function best(){const ks=Object.keys(H).filter(OK).sort();let b=0,n=0,p=null;for(const k of ks){n=p&&ymd(addD(parse(p),1))===k?n+1:1;b=Math.max(b,n);p=k}return b}
 
 /* ===== 7. 화면 ===== */
-const VER='Rev3 (발행일 2026-12-25)';
+const VER='Rev4 (발행일 2026-12-25)';
 const OWN=isSecureContext&&location.protocol.startsWith('http')&&!/claude/.test(location.hostname)&&self===top,CANINST=OWN&&!(navigator.standalone||matchMedia('(display-mode: standalone)').matches);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let today=ymd(new Date()),sel=dow(new Date()),statDay=today,calY,calM,yearY;
@@ -652,8 +652,8 @@ function cue(){const s=T.list[T.i],c=T.on&&s.nx&&T.left<=10000?(T.left>5000?'pre
   const key=T.i+c;if(key!==T.cueKey){const was=T.cue;T.cueKey=key;T.cue=c;
     pstage.speed=c==='pre'?Math.max(1,pstage.T/4.8):1;
     if(c||was)pstage.seek(0);motion()}
-  $('#tCue').hidden=!c;if(c)$('#tCue').innerHTML=c==='pre'?'<b>빠른 미리보기</b><span>이렇게 움직여요</span>':`<b>시작 자세 잡기</b><span>${LR(ANIMS[s.a].st,s.mir)}</span>`}
-function full(v){v?layerOn():layerOff();(v?document.body:$('#slot')).append($('#play'));$('#play').classList.toggle('full',v);pstage.pad=v?68:0;document.body.classList.toggle('lock',v);$('#tMin').hidden=!v;requestAnimationFrame(()=>pstage.resize())}
+  $('#tCue').hidden=!c;if(c)$('#tHint').hidden=true;if(c)$('#tCue').innerHTML=c==='pre'?'<b>빠른 미리보기</b><span>이렇게 움직여요</span>':`<b>시작 자세 잡기</b><span>${LR(ANIMS[s.a].st,s.mir)}</span>`}
+function full(v){v?layerOn():layerOff();(v?document.body:$('#slot')).append($('#play'));$('#play').classList.toggle('full',v);pstage.pad=v?68:0;document.body.classList.toggle('lock',v);$('#tMin').hidden=!v;$('#tHint').hidden=!v;requestAnimationFrame(()=>pstage.resize())}
 function arm1(now){const s=T.list[T.i];T.beeped=99;if(s.t===null)T.t0=now;else{T.left=s.t*1000;T.end=now+T.left}}
 function mark(s){if(s.last&&!T.skip.has(s.id)&&T.date){const r=H[T.date]||{done:[]};if(!r.done.includes(s.id)){H[T.date]={done:[...r.done,s.id]};save();renderDays()}}}
 function tReset(){T.list=plan();T.i=0;T.run=T.on=T.fin=false;T.skip.clear();T.left=(T.list[0].t||0)*1000;T.beeped=99;T.date=null;wakeOff();motion();tDraw()}
@@ -740,11 +740,19 @@ $('#mClose').onclick=closeGuide;$('#mPlay').onclick=()=>setPlay(!stage.play);
 $('#mSlow').onclick=e=>{stage.speed=stage.speed===1?.5:1;e.target.setAttribute('aria-pressed',stage.speed===.5)};
 $('#mView').onclick=()=>{stage.yaw=stage.yaw+45;if(stage.yaw>180)stage.yaw-=360;stage.fit();stage.draw()};
 $('#mSeek').oninput=e=>{setPlay(false);stage.seek(e.target.value/1000*stage.T)};
-{let px=null;const c=$('#cv');c.onpointerdown=e=>{px=e.clientX;try{c.setPointerCapture(e.pointerId)}catch(_){}};c.onpointermove=e=>{if(px===null)return;stage.yaw+=(e.clientX-px)*.6;px=e.clientX;stage.fit();stage.draw()};c.onpointerup=c.onpointercancel=()=>px=null}
+{let px=null;const c=$('#cv');c.onpointerdown=e=>{px=e.clientX;try{c.setPointerCapture(e.pointerId)}catch(_){}};c.onpointermove=e=>{if(px===null)return;stage.yaw-=(e.clientX-px)*.6;px=e.clientX;stage.fit();stage.draw()};c.onpointerup=c.onpointercancel=()=>px=null}
 document.addEventListener('keydown',e=>{if($('#modal').hidden)return;if(e.key==='Escape')closeGuide();
   if(e.key==='Tab'){const f=$$('#sheet button,#sheet input').filter(x=>x.offsetParent);if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}}});
 addEventListener('resize',()=>{MAIN.scrollTo({left:TABS.indexOf(view)*MAIN.clientWidth,behavior:'instant'});pstage.resize();if(!$('#modal').hidden)stage.resize()});
-$('#tGo').onclick=tMain;$('#tReset').onclick=()=>{full(false);tReset()};$('#tSkip').onclick=tSkip;$('#tAlt').onclick=tAlt;$('#cv2').onclick=()=>{T.still=!T.still;motion();toast(T.still?'그림을 멈췄어요. 다시 누르면 움직여요.':'그림을 다시 움직여요.')};$('#tMin').onclick=()=>full(false);$('#tMax').onclick=()=>full(true);
+$('#tGo').onclick=tMain;$('#tReset').onclick=()=>{full(false);tReset()};$('#tSkip').onclick=tSkip;$('#tAlt').onclick=tAlt;{// 전체화면: 밀면 시점 회전, 짧게 누르면 멈춤/재생
+ const c=$('#cv2');let p=null,moved=false;
+ c.onpointerdown=e=>{moved=false;if(!$('#play').classList.contains('full')||p)return;p={id:e.pointerId,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY};try{c.setPointerCapture(e.pointerId)}catch(_){}};
+ c.onpointermove=e=>{if(!p||e.pointerId!==p.id)return;if(!moved&&Math.hypot(e.clientX-p.x0,e.clientY-p.y0)<8)return;
+   if(!moved){moved=true;p.x=e.clientX;p.y=e.clientY;$('#tHint').hidden=true}
+   pstage.yaw-=(e.clientX-p.x)*.6*(pstage.mir||1);pstage.pitch=Math.max(0,Math.min(70,pstage.pitch+(e.clientY-p.y)*.4));p.x=e.clientX;p.y=e.clientY;pstage.fit();pstage.draw()};
+ c.onpointerup=c.onpointercancel=()=>p=null;
+ c.onclick=()=>{if(moved){moved=false;return}T.still=!T.still;motion();toast(T.still?'그림을 멈췄어요. 다시 누르면 움직여요.':'그림을 다시 움직여요.')}}
+$('#tMin').onclick=()=>full(false);$('#tMax').onclick=()=>full(true);
 $('#bSample').onclick=sample;
 $('#bUnsample').onclick=()=>{for(const k in H)if(H[k].sample)delete H[k];save();renderDays();renderStats();toast('샘플만 지웠어요.')};
 $('#bReset').onclick=e=>twice(e.target,'한 번 더 누르면 모두 삭제',()=>{H={};save();renderDays();renderStats();toast('기록을 모두 지웠어요.')});
