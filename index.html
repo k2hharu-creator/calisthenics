@@ -79,7 +79,7 @@ body.paged{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-directio
 textarea{width:100%;height:70px;margin-top:8px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:10px;font-size:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #modal,.ovl{position:fixed;inset:0;z-index:20;background:rgba(8,16,19,.6);display:flex;align-items:flex-end;justify-content:center}
-#sheet,#inst,#planSheet,#wtSheet{background:var(--card);width:100%;max-width:560px;max-height:96vh;max-height:96dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:20px 20px 0 0;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
+#sheet,#inst,#planSheet,#wtSheet,#painSheet{background:var(--card);width:100%;max-width:560px;max-height:96vh;max-height:96dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:20px 20px 0 0;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
 .mh{position:sticky;top:0;background:var(--card);z-index:2;display:flex;align-items:center;gap:10px;padding:12px 0 8px}.mh div{flex:1;min-width:0}.mh h2{font-size:21px}.mh p{font-size:14px;color:var(--ink2)}#mClose,#planX,#wX{min-width:56px;height:44px;border-radius:12px;background:var(--bg);text-align:center;font-weight:600;font-size:15px}
 .seg{display:flex;gap:6px;margin:2px 0 10px;flex-wrap:wrap}.seg button{flex:1 1 auto;min-height:44px;padding:6px 10px;border:1.5px solid var(--line);border-radius:11px;text-align:center;font-size:15px;font-weight:600}.seg button[aria-pressed=true]{background:var(--soft);color:var(--acc);border-color:var(--acc)}
 .stage{position:relative;background:var(--stage);border-radius:16px;overflow:hidden}#cv{display:block;width:100%;height:min(72vw,310px);touch-action:pan-y;cursor:grab}
@@ -99,7 +99,7 @@ dl div{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:9px 0;border
 @media (orientation:landscape) and (max-height:520px){#play.full{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto 1fr auto;gap:0 16px;padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}.full .ph{grid-column:2}.full .stage{grid-column:1;grid-row:1/4}.full .tx{grid-column:2;align-self:center;padding:0}.full .tb{grid-column:2}.full #tNum:not(.sm){font-size:64px}.full #tAmt{font-size:32px}}
 #iTabs{margin:10px 0}#iSteps{list-style:none;padding:0}#iSteps li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}#iSteps li>svg{width:100%;display:block}#iSteps li div{display:flex;gap:9px;align-items:flex-start}#iSteps em{flex:none;width:26px;height:26px;border-radius:50%;background:var(--right);color:#1c0a04;font-style:normal;font-weight:800;text-align:center;line-height:26px;font-size:15px}#iSteps p{font-size:14px;color:var(--ink2);line-height:1.45}#iSteps p b{display:block;font-size:16px;color:var(--ink);margin-bottom:2px}#iSteps u{text-decoration:none;font-weight:800;color:var(--ink)}.ik svg{width:21px;height:21px;vertical-align:-5px;color:var(--right)}
 #per{gap:4px}#per button{font-size:14px}
-#wtSheet{padding-bottom:0}.fd{display:grid;grid-template-columns:1fr 128px 28px;align-items:center;gap:8px;min-height:62px;border-bottom:1px solid var(--line)}.fd b{font-size:17px}.fd input,.wi input{width:100%;height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:20px;font-weight:700;text-align:center}.fd input::placeholder,.wi input::placeholder{font-weight:400;font-size:15px;color:var(--ink2)}.fd span{color:var(--ink2)}#wB .sub{margin-top:10px}#wGo:disabled{opacity:.4}
+#wtSheet,#painSheet{padding-bottom:0}.fd{display:grid;grid-template-columns:1fr 128px 28px;align-items:center;gap:8px;min-height:62px;border-bottom:1px solid var(--line)}.fd b{font-size:17px}.fd input,.wi input{width:100%;height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:20px;font-weight:700;text-align:center}.fd input::placeholder,.wi input::placeholder{font-weight:400;font-size:15px;color:var(--ink2)}.fd span{color:var(--ink2)}#wB .sub{margin-top:10px}#wGo:disabled{opacity:.4}
 .wm{border-radius:11px;padding:9px 12px;margin:8px 0;font-size:15px;background:var(--soft)}.wm.w{background:var(--hand);color:var(--handink)}.wi{display:grid;grid-template-columns:112px 1fr;gap:8px;margin-top:8px}.wi .fill{margin:0;min-height:46px}.yr .gl2{stroke:var(--right);stroke-dasharray:4 4;stroke-width:1.5}#wUndo{font-size:14px}
 #planSheet{display:flex;flex-direction:column;height:min(760px,94vh);height:min(760px,94dvh);padding-bottom:0}#planB{flex:1}.pf{position:sticky;bottom:0;background:var(--card);display:flex;gap:8px;padding:8px 0 calc(16px + env(safe-area-inset-bottom))}.pf button{margin:0;min-height:52px}.pf .line{flex:0 0 96px}
 .gl{display:grid;gap:8px;padding-top:4px}.gl button{padding:11px 14px;border:1.5px solid var(--line);border-radius:13px;min-height:58px}.gl b{display:block;font-size:17px;line-height:1.35}.gl span{font-size:14px;color:var(--ink2)}.gl [aria-pressed=true]{background:var(--soft);border-color:var(--acc)}.gl [aria-pressed=true] b{color:var(--acc)}
@@ -115,6 +115,9 @@ dl div{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:9px 0;border
 .cal .mil{position:relative}.cal .mil::after,.lg .dot{content:"";width:7px;height:7px;border-radius:50%;background:var(--right)}.cal .mil::after{position:absolute;right:3px;top:3px;box-shadow:0 0 0 1.5px var(--card)}
 #sVer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px}#sVer p{font-size:14px;font-weight:600}#sVer span{display:block;font-size:13px;font-weight:400;color:var(--ink2)}#sVer .line{width:auto;margin:0;min-height:44px;padding:6px 12px;font-size:15px;white-space:nowrap;flex:none}
 #upd{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:540px;margin:auto;z-index:14;display:flex;align-items:center;gap:8px;background:var(--soft);border:1.5px solid var(--acc);border-radius:16px;padding:10px 12px;box-shadow:0 8px 30px #000}#upd p{flex:1;font-size:13px;color:var(--ink2);line-height:1.35}#upd b{display:block;font-size:16px;color:var(--ink)}#upd button{width:auto;margin:0;padding:8px 12px;font-size:15px;white-space:nowrap}
+.pr{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}.pr>b{width:76px;flex:none;font-size:15px;line-height:1.25;word-break:keep-all}.pr .seg{flex:1;margin:0;flex-wrap:nowrap;gap:5px}.pr .seg button{flex:1;padding:4px 2px;font-size:14px;white-space:nowrap}.pr .seg button[data-pv="1"][aria-pressed=true]{background:var(--hand);color:var(--handink);border-color:var(--handink)}.pr .seg button[data-pv="2"][aria-pressed=true]{background:#3B1620;color:#FDA4AF;border-color:#FDA4AF}#painM{margin:10px 0}
+.pn{font-style:normal;font-size:12px;font-weight:600;color:var(--right);margin-left:7px;white-space:nowrap}.pc{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;flex:none}.pc p{font-size:14px;color:var(--ink2);line-height:1.35}.pc p b{display:block;font-size:16px;color:var(--ink)}.pc .line{width:auto;margin:0;min-height:44px;padding:6px 14px;font-size:15px;flex:none}
+.paged .course .open{min-width:0}@media (max-width:350px){.paged .course .open span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:15px;opacity:0;pointer-events:none;transition:.2s;z-index:30;width:max-content;max-width:88vw}body:has(#upd:not([hidden])) #toast{bottom:calc(100px + env(safe-area-inset-bottom))}#toast.on{opacity:1;transform:translate(-50%,0)}
 footer{font-size:13px;color:var(--ink2);padding:18px 2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -158,6 +161,7 @@ footer{font-size:13px;color:var(--ink2);padding:18px 2px}
 </div>
 </main>
 <div id="upd" role="status" hidden><p><b>새 버전이 나왔어요</b>기록은 그대로 남아요</p><button class="line" id="uNo">나중에</button><button class="fill" id="uGo">업데이트</button></div>
+<div id="painw" class="ovl" hidden><div id="painSheet" role="dialog" aria-modal="true" aria-labelledby="painT"><div class="mh"><div><h2 id="painT">아픈 곳이 있나요?</h2></div><button id="painX">닫기</button></div><p class="sub">부담되는 동작을 피하도록 코스를 바꿔요. 치료나 진단이 아니에요.</p><div id="painB"></div><p id="painM" aria-live="polite"></p><p class="sub">운동 중 가슴이 조이거나 아프고, 숨이 심하게 차거나 식은땀이 나면 바로 멈추고 119에 연락하세요.</p><div class="pf"><button class="fill" id="painGo">저장</button></div></div></div>
 <div id="wtw" class="ovl" hidden><div id="wtSheet" role="dialog" aria-modal="true" aria-labelledby="wT"><div class="mh"><div><h2 id="wT">체중 기록</h2></div><button id="wX">닫기</button></div><div id="wB"></div><div class="pf"><button class="fill" id="wGo">저장</button></div></div></div>
 <div id="planw" class="ovl" hidden><div id="planSheet" role="dialog" aria-modal="true" aria-labelledby="planT"><div class="mh"><div><p id="planN"></p><h2 id="planT"></h2></div><button id="planX">닫기</button></div><div id="planB"></div><div class="pf"><button class="line" id="planPrev">이전</button><button class="fill" id="planNext">다음</button></div></div></div>
 <div id="instw" class="ovl" hidden><div id="inst"><h2 id="iT"></h2><p class="sub" id="iP"></p><button class="fill" id="iGo"></button><div class="seg" id="iTabs"></div><ol id="iSteps"></ol><button class="line" id="iNo">닫기</button></div></div>
@@ -388,6 +392,11 @@ lunge:{n:'리버스 런지',m:'허벅지 · 엉덩이 · 균형',yaw:15,trace:'a
  build:p=>Object.assign({},p,{hR:[p.H[0]+3,p.H[1]+4,19],hL:[p.H[0]+3,p.H[1]+4,-19]}),base:{tp:87,eR:[-.7,0,1],eL:[-.7,0,-1],kR:[1,-.25,0],kL:[1,-.25,0]},
  steps:[{k:0,t:.4,n:'서기',c:'배에 힘을 주고 정면을 본다.',b:'준비'},{k:1,t:1.5,n:'오른발 뒤로',c:'뒷무릎을 바닥 가까이. 앞발에 체중.',b:'들이마시기',lift:{aR:7}},{k:0,t:1.3,n:'앞발로 밀어 복귀',c:'왼발 뒤꿈치로 바닥을 민다.',b:'내쉬기',lift:{aR:7}},{k:2,t:1.5,n:'왼발 뒤로',c:'상체는 세운 채 같은 깊이로.',b:'들이마시기',lift:{aL:7}},{k:0,t:1.3,n:'앞발로 밀어 복귀',c:'좌우 번갈아 반복.',b:'내쉬기',lift:{aL:7}}],
  bad:'앞무릎이 안으로 쏠리거나 상체가 앞으로 쏟아지는 것',ez:'벽이나 의자를 가볍게 짚고 깊이를 줄인다',fn:'손 부담 없음.'},
+breath:{n:'누워서 숨쉬기',m:'긴장 풀기 · 회복',yaw:15,trace:null,fix:['S','anR','anL'],props:[FL],
+ sp:'바닥(매트) — 등 전체 + 발바닥',st:'누워서 무릎을 세우고 온몸의 힘을 뺀다.',pk:'들이마실 때 배가 천천히 부풀어 오른 순간.',tr:'몸은 움직이지 않는다. 배만 오르내린다.',
+ keys:[{b:0},{b:.6}],build:bridge,base:{lat:SUP,hR:[-53,4,-26],hL:[-53,4,26],eR:[0,0,-1],eL:[0,0,1],aR:[-84,7,-10],aL:[-84,7,10],kR:[0,1,0],kL:[0,1,0],tR:[-1,-.35,0],tL:[-1,-.35,0]},
+ steps:[{k:1,t:4,n:'들이마시기',c:'코로 4초 동안 배를 부풀린다.',b:'들이마시기'},{k:0,t:6,n:'내쉬기',c:'입으로 6초 동안 길게 내쉰다.',b:'내쉬기'}],
+ bad:'가슴과 어깨를 들썩이며 숨 쉬는 것',ez:'누운 자세가 불편하면 의자에 기대앉아서 한다',fn:'손 부담이 없다.'},
 bridge:{n:'글루트 브릿지',m:'엉덩이 · 허벅지 뒤',yaw:15,trace:'H',fix:['S','anR','anL'],props:[FL],
  sp:'바닥(매트) — 어깨 뒤쪽 + 발바닥',st:'누워서 무릎을 세우고 발은 골반너비. 팔은 옆.',pk:'어깨·골반·무릎이 일직선, 정강이는 수직.',tr:'어깨를 축으로 골반만 올라갔다 내려온다.',
  keys:[{b:0},{b:24.6}],build:bridge,base:{lat:SUP,hR:[-53,4,-26],hL:[-53,4,26],eR:[0,0,-1],eL:[0,0,1],aR:[-84,7,-10],aL:[-84,7,10],kR:[0,1,0],kL:[0,1,0],tR:[-1,-.35,0],tL:[-1,-.35,0]},
@@ -577,6 +586,45 @@ const SETS={
 /* ===== 5-2. 내 플랜: 목표·수준·기간에 맞춰 요일 코스를 만든다 ===== */
 // 세트 정보 [세트, 횟수(문자) 또는 초(숫자), 휴식]을 기본 코스 항목에 붙인다
 BASE.forEach(d=>{d.x.forEach(x=>{x[6]=(SETS[d.k]||{})[x[0]]});if(d.k==='sat')d.cir=[40,20,120]});
+/* ===== 5-0. 아픈 곳: 부위별로 부담되는 동작을 다른 동작으로 바꾼다. 치료가 아니라 피하기 위한 기능 ===== */
+const NKEY='cal_pain_v1',AREA={hand:'손가락·손목',shoulder:'어깨',neck:'목',back:'허리',knee:'무릎',ankle:'발목'};
+// [조금 불편해도 빼는 동작, 많이 아플 때 더 빼는 동작]
+const LOAD={
+ hand:['pushup wide diamond pike chairdip shtap mside preach climber burpee pullup chinup negative kneeraise','incline dips row climberc wrist forearm massage heat calf wpull'],
+ shoulder:['pushup wide diamond pike dips chairdip shtap mside preach burpee jack pullup chinup negative kneeraise sideplank climber','incline row climberc fplank superman wpull hollow deadbug kneeup thoracic wrist calf'],
+ neck:['crunch hollow superman kneeup mside pike burpee jack','legraise wpull pushup wide diamond incline shtap preach fplank sideplank climber climberc pullup chinup negative kneeraise row dips chairdip thoracic bridge'],
+ back:['crunch legraise hollow superman kneeraise burpee jack mside preach shtap climber climberc pike kneeup','squat lunge sqhold airsquat pushup wide diamond incline sideplank fplank deadbug bridge thoracic wpull row dips chairdip pullup chinup negative calf'],
+ knee:['squat lunge sqhold airsquat burpee jack climber','kneeup climberc bridge calf walk chairdip row negative'],
+ ankle:['jack burpee calf lunge climber kneeup pike','squat sqhold airsquat walk climberc pushup wide diamond incline preach shtap fplank mside sideplank chairdip negative row bridge']
+};
+for(const k in LOAD)LOAD[k]=LOAD[k].map(s=>new Set(s.split(' ')));
+const okN=o=>{if(!o||typeof o!=='object'||Array.isArray(o))return null;const r={};for(const k in AREA)if(o[k]===1||o[k]===2)r[k]=o[k];return r};
+let PAIN={},painAsked=false;
+const hurt=k=>PAIN[k]||0,painList=()=>Object.keys(AREA).filter(hurt),painText=()=>painList().map(k=>AREA[k]+(hurt(k)===2?'(많이)':'')).join(', ')||'없음';
+const why=a=>Object.keys(AREA).filter(k=>hurt(k)&&(LOAD[k][0].has(a)||hurt(k)===2&&LOAD[k][1].has(a)));
+const free=a=>!why(a).length,note=a=>{const w=why(a);return w.length?AREA[w[0]]+' 때문에 바꿈':''};
+const SUBS=[['pushup wide diamond pike dips chairdip incline shtap','incline wpull deadbug bridge squat fplank calf walk'],['pullup chinup negative row wpull','wpull superman bridge deadbug squat fplank calf walk'],['squat lunge sqhold airsquat bridge calf','bridge calf deadbug fplank sideplank walk'],['jack climber climberc burpee airsquat','airsquat bridge deadbug kneeup jack climberc fplank walk'],['','deadbug fplank bridge sideplank crunch squat calf walk']].map(a=>a.map(s=>s.split(' ')));
+const SUBD={incline:['5~8회','8~12회','15~20회','20~25회'],wpull:['8~10회','10~12회','12~15회','15~18회'],superman:['6~8회','8~10회','10~12회','12~15회'],bridge:['8~10회','12~15회','15~20회','20~25회'],squat:['8~10회','12~15회','18~20회','22~25회'],crunch:['6~8회','10~12회','14~16회','18~20회'],deadbug:['좌우 각 5~6회','좌우 각 6~8회','좌우 각 8~10회','좌우 각 10~12회'],calf:['8회','12회','15회','20회'],fplank:[10,20,30,40],sideplank:[12,20,30,40],walk:[600,600,600,600]};
+function adapt(d,t){
+  if(!painList().length)return d;
+  const sev=painList().some(k=>hurt(k)===2),keep=new Set(d.x.filter(x=>x[5]==='m'&&x[2].some(free)).map(x=>x[0])),used=new Set(),out=[];let chg=false,orig=0,n=0;
+  for(const x of d.x){const f=x[2].filter(free),same=f.length===x[2].length;
+    if(x[0]==='warm'||x[0]==='cool'){const a=f.length?f:[['walk','thoracic','forearm','massage'].find(free)||'breath'],y=[...x];y[2]=a;out.push(y);continue}
+    if(x[5]!=='m'){if(f.length)out.push(x);else chg=true;continue}
+    if(sev&&n>=3){chg=true;continue}
+    if(f.length){if(used.has(x[0]))continue;const y=[...x];y[2]=f;if(f[0]!==x[2][0]){y[1]=ANIMS[f[0]].n;y[7]=note(x[2][0]);chg=true}else if(!same&&/\/|또는/.test(x[1]))y[1]=ANIMS[f[0]].n;if(x[7])chg=true;used.add(x[0]);out.push(y);orig++;n++;continue}
+    chg=true;const a0=x[2][0],g=(d.cir?SUBS[3]:SUBS.find(s=>s[0].includes(a0))||SUBS[4])[1],a=g.find(k=>free(k)&&!used.has(k)&&!keep.has(k)&&!(k==='squat'&&keep.has('airsquat')));
+    if(!a)continue;used.add(a);n++;
+    if(d.cir){out.push([a,ANIMS[a].n,[a],x[3],x[4],'m',undefined,note(a0)]);continue}
+    const i={id:a,s:[a==='walk'?1:Math.min(3,(x[6]||[3])[0]),SUBD[a][t],a==='walk'?20:60]};
+    out.push([a,ANIMS[a].n,[a],doseOf(i),itemMin(i),'m',i.s,note(a0)])}
+  const m=out.filter(x=>x[5]==='m'),r={...d,x:out};
+  if(d.mil)r.main=m.length?m[0][2][0]:'breath';
+  if(!m.length)r.cir=r.rounds=undefined;
+  if(!m.length){r.t='쉬는 날';r.s='몸 풀기만 가볍게'}else if(d.mil){r.t=ANIMS[r.main].n}else if(!orig){r.t='몸에 맞춘 코스';r.s='아픈 곳을 피한 동작'}
+  r.chg=chg;if(chg&&!d.mil)r.q=(m.length?m:out).filter(x=>x[0]!=='walk').slice(0,3).map(x=>ANIMS[x[2][0]].n.replace(/ \(.*/,'')+' 자세');
+  return r}
+const pill=x=>x[7]?`<i class="pn">${x[7]}</i>`:'';
 const PKEY='cal_plan_v1';
 const GOALS={
  base:['균형 잡힌 몸','밀기·당기기·코어·하체를 고르게'],
@@ -631,7 +679,7 @@ const setSec=(a,s)=>typeof s==='number'?(['sideplank','stretch'].includes(a)?s*2
 const itemMin=i=>Math.max(1,Math.round((i.id==='stretch'?i.s[0]*3*45:i.s[0]*(setSec(i.id,i.s[1])*(both(i.id)?2:1))+Math.max(0,i.s[0]-1)*i.s[2]+30)/60));
 const doseOf=i=>{const [n,a,r]=i.s;if(i.id==='walk')return `${a/60}분 · 대화 가능한 속도`;if(i.id==='stretch')return '동작별 2세트 × 30~40초';
   return `${n}세트 × ${both(i.id)?'좌우 각 ':''}${typeof a==='number'?(i.id==='sideplank'?'좌우 각 ':'')+a+'초':a.replace(/, (.*)$/,'($1)')} · 휴식 ${r}초`};
-function buildDays(p){
+function buildDays(p){p={...p,hand:hurt('hand')>0};
   const t=tier(p);
   return BASE.map((b,di)=>{const tp=TPL[p.goal][di],o={k:b.k,d:b.d,q:null};
     if(tp==='rest')return {...b,tip:p.hand?b.tip:null};
@@ -649,7 +697,9 @@ function buildDays(p){
 }
 const okPlan=p=>p&&typeof p==='object'&&Object.hasOwn(TPL,p.goal)&&[10,20,30].includes(p.days)&&/^\d{4}-\d{2}-\d{2}$/.test(p.start)&&p.push>=0&&p.push<=100&&p.pull>=0&&p.pull<=50?{goal:p.goal,push:Math.round(+p.push),pull:Math.round(+p.pull),bar:!!p.bar,dip:!!p.dip,hand:!!p.hand,days:p.days,start:p.start}:null;
 let PLAN=null;try{PLAN=okPlan(JSON.parse(localStorage.getItem(PKEY)||'null'))}catch(e){}
-let DAYS=PLAN?buildDays(PLAN):BASE;
+// 저장된 값이 없고 예전 손목 설정이 켜져 있었다면 이어받는다
+{let r=null;try{r=okN(JSON.parse(localStorage.getItem(NKEY)||'null'));if(!r){const m=JSON.parse(localStorage.getItem('cal_mil_v1')||'null');if(PLAN&&PLAN.hand||m&&m.hand===true)r={hand:1}}}catch(e){}if(r){PAIN=r;painAsked=true}}
+let DAYS;const setDays=()=>{DAYS=(PLAN?buildDays(PLAN):BASE).map(d=>adapt(d,PLAN?tier(PLAN):1))};setDays();
 
 /* ===== 5-3. 밀리터리 28일: 요일 코스와 따로 가는 순서형 프로그램 ===== */
 // 날짜별 대표 운동. A 사이드 플랭크, B 푸쉬업, C 플랭크 한 손 들기, D 크런치, E 서서 무릎-팔꿈치
@@ -662,13 +712,13 @@ function okM(o){if(!o||typeof o!=='object')return null;const done={};let n=0;if(
   return {lv:[0,1,2,3].includes(o.lv)?o.lv:null,hand:typeof o.hand==='boolean'?o.hand:null,done}}
 let M=null;try{M=okM(JSON.parse(localStorage.getItem(MKEY)||'null'))}catch(e){}
 M=M||{lv:null,hand:null,done:{}};
-const mLv=()=>M.lv!=null?M.lv:PLAN?tier(PLAN):1,mHand=()=>M.hand!=null?M.hand:!!(PLAN&&PLAN.hand);
-function milItem(k,w,sets,rest){const t=mLv(),h=mHand(),T4=(a,b)=>a[t]+(b||0)*w,E=n=>`좌우 각 ${n}회`;
-  const it=(id,s,r)=>{const i={id,n:ANIMS[id].n,a:[id],s:[sets,s,r||rest]};return i};
-  if(k==='push'){if(t===0||h){const p=t===0?6:[0,8,16,24][t];return it('incline',`${p+w}~${p+w+3}회`,75)}
+const mLv=()=>M.lv!=null?M.lv:PLAN?tier(PLAN):1;
+function milItem(k,w,sets,rest){const t=mLv(),T4=(a,b)=>a[t]+(b||0)*w,E=n=>`좌우 각 ${n}회`;
+  const it=(id,s,r)=>{const i={id,n:ANIMS[id].n,a:[id],s:[sets,s,r||rest]};if(sw)i.nt=note(sw);return i};let sw='';
+  if(k==='push'){if(t===0||!free('pushup')){if(t)sw='pushup';const p=t===0?6:[0,8,16,24][t];return it('incline',`${p+w}~${p+w+3}회`,75)}
     const p=PLAN&&tier(PLAN)===t?PLAN.push:[0,8,20,35][t],lo=Math.max(1,Math.round(p*(.42+.05*w))),hi=Math.max(lo,Math.round(p*(.56+.05*w)));return it('pushup',lo===hi?lo+'회':`${lo}~${hi}회`,75)}
-  if(k==='mside')return h?it('sideplank',T4([12,20,30,40],3)):it('mside',T4([4,6,10,12],1)+'회');
-  if(k==='preach')return h?it('fplank',T4([10,20,30,40],5)):it('preach',E(T4([3,5,8,10],1)));
+  if(k==='mside'&&!free(k)&&free('sideplank'))sw=k;if(k==='mside')return sw?it('sideplank',T4([12,20,30,40],3)):it('mside',T4([4,6,10,12],1)+'회');
+  if(k==='preach'&&!free(k)&&free('fplank'))sw=k;if(k==='preach')return sw?it('fplank',T4([10,20,30,40],5)):it('preach',E(T4([3,5,8,10],1)));
   return it(k,{fplank:()=>T4([10,20,30,40],5),sqhold:()=>T4([15,20,30,40],5),crunch:()=>T4([6,10,14,18],2)+'회',kneeup:()=>E(T4([8,12,16,20],1)),squat:()=>T4([8,12,18,22],2)+'회',lunge:()=>E(T4([5,8,10,12],1)),bridge:()=>T4([8,12,15,20],2)+'회',superman:()=>T4([6,8,10,12],1)+'회',wpull:()=>T4([8,10,12,15],1)+'회'}[k]());
 }
 function milDay(n){const c=MSEQ[n-1],w=Math.floor((n-1)/7),rec=n%7===0,v=MSEQ.slice(0,n-1).split(c).length-1,sup=MSUP[c][v%2];
@@ -677,8 +727,8 @@ function milDay(n){const c=MSEQ[n-1],w=Math.floor((n-1)/7),rec=n%7===0,v=MSEQ.sl
   const sum=()=>its.reduce((s,i)=>s+itemMin(i),6),max=rec?18:26;
   for(let g=0;g<12&&sum()>max;g++){const m=its.filter(i=>i.s[0]>2).sort((a,b)=>itemMin(b)-itemMin(a))[0];if(!m)break;m.s[0]--}
   const f=ANIMS[its[0].a[0]];
-  return {mil:n,d:n+'일차',t:f.n,s:rec?'가벼운 날 · 세트를 줄여요':f.m,rec,main:its[0].a[0],
-   x:[['warm','워밍업',['walk','airsquat','thoracic'],'3분 · 각 동작을 번갈아 천천히',3,'w',180],...its.map(i=>[i.id,i.n,i.a,doseOf(i),itemMin(i),'m',i.s]),['cool','마무리 스트레칭',['forearm','thoracic'],'3분 · 좌우 각 45초',3,'c',180]]}}
+  return adapt({mil:n,d:n+'일차',t:f.n,s:rec?'가벼운 날 · 세트를 줄여요':f.m,rec,main:its[0].a[0],
+   x:[['warm','워밍업',['walk','airsquat','thoracic'],'3분 · 각 동작을 번갈아 천천히',3,'w',180],...its.map(i=>[i.id,i.n,i.a,doseOf(i),itemMin(i),'m',i.s,i.nt]),['cool','마무리 스트레칭',['forearm','thoracic'],'3분 · 좌우 각 45초',3,'c',180]]},mLv())}
 const milPct=n=>{const r=M.done[n];if(!r)return 0;const x=milDay(n).x;return x.filter(e=>r.ids.includes(e[0])).length/x.length};
 // 수준이나 손목 설정을 나중에 바꿔도 끝낸 날이 풀리지 않게 완료일(d)로 판단한다
 const mOK=n=>!!(M.done[n]&&M.done[n].d),mCount=()=>Object.values(M.done).filter(r=>r.d).length;
@@ -699,7 +749,7 @@ let storeOK=true;
 const isOld=v=>v&&typeof v==='object'&&!Array.isArray(v.done)&&Object.keys(v).length>0;
 function fromOld(v,day){const m=day.x.filter(x=>x[5]==='m').map(x=>x[0]),r=[];for(const id in v){if(!v[id])continue;const q=id.match(/^([a-z]{3})-([wmc])(\d)$/);if(!q||q[1]!==day.k)continue;
   if(q[2]==='w')r.push('warm');else if(q[2]==='m')r.push(m[q[3]-1]);else if(day.k==='wed')r.push('stretch','cool');else day.x.filter(x=>x[5]==='c').forEach(x=>r.push(x[0]))}return r}
-const KNOWN=new Set([...BASE.flatMap(d=>d.x.map(x=>x[0])),'incline','wpull','negative','pullup']);
+const KNOWN=new Set([...BASE.flatMap(d=>d.x.map(x=>x[0])),'incline','wpull','negative','pullup',...Object.keys(ANIMS)]);
 const SECOF=i=>i==='warm'?'w':['cool','heat','massage'].includes(i)?'c':'m';
 function clean(o){const r={};if(!o||typeof o!=='object'||Array.isArray(o))return r;
   for(const k in o){if(!/^\d{4}-\d{2}-\d{2}$/.test(k)||ymd(parse(k))!==k)continue;const v=o[k],day=BASE[dow(parse(k))];if(!v||typeof v!=='object')continue;
@@ -719,7 +769,7 @@ function streak(){let d=parse(today),n=0;if(!ACT(today))d=addD(d,-1);while(ACT(y
 function best(){const ks=actDays().sort();let b=0,n=0,p=null;for(const k of ks){n=p&&ymd(addD(parse(p),1))===k?n+1:1;b=Math.max(b,n);p=k}return b}
 
 /* ===== 7. 화면 ===== */
-const VER='Rev9 (발행일 2026-12-28)';
+const VER='Rev10 (발행일 2026-12-28)';
 const OWN=isSecureContext&&location.protocol.startsWith('http')&&!/claude/.test(location.hostname)&&self===top,CANINST=OWN&&!(navigator.standalone||matchMedia('(display-mode: standalone)').matches);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let today=ymd(new Date()),sel=dow(new Date()),statDay=today,calY,calM,yearY;
@@ -732,15 +782,15 @@ const kd=k=>{const d=parse(k);return (d.getMonth()+1)+'월 '+d.getDate()+'일 '+
 function renderDays(){
   $('#strip').innerHTML=DAYS.map((d,i)=>{const k=dateOf(i),p=pct(k);return `<button class="day${i===sel?' on':''}${k===today?' now':''}" data-i="${i}" aria-pressed="${i===sel}" aria-label="${d.d}요일 ${d.t}, 완료 ${p}%"><b>${d.d}</b><span>${parse(k).getDate()}</span><i style="--p:${p}%"></i></button>`}).join('');
   $('#courses').innerHTML=DAYS.map((d,i)=>{const k=dateOf(i),done=(H[k]||{done:[]}).done,fut=k>today,min=d.x.reduce((s,x)=>s+x[4],0);
-    const li=d.x.map(x=>{const on=done.includes(x[0]);return `<div class="ex${on?' done':''}"><label><input type="checkbox" data-k="${k}" data-id="${x[0]}" ${on?'checked':''} aria-label="${x[1]} 완료"><span class="box" aria-hidden="true"></span></label><button class="open" data-i="${i}" data-id="${x[0]}"><b>${x[1]}</b><span>${x[3]}</span></button></div>`}).join('');
-    return `<section class="course" id="c${i}" ${i===sel?'':'hidden'}><div class="page"><header><div><h2>${d.t}</h2><p>${k===today?`${d.s} · 강도 ${d.lv}`:fut?`${kd(k)} 미리보기 · 체크는 그날부터`:`${kd(k)} 기록 수정 중`}</p></div><p class="min"><b>${min}</b>분</p></header>
+    const li=d.x.map(x=>{const on=done.includes(x[0]);return `<div class="ex${on?' done':''}"><label><input type="checkbox" data-k="${k}" data-id="${x[0]}" ${on?'checked':''} aria-label="${x[1]} 완료"><span class="box" aria-hidden="true"></span></label><button class="open" data-i="${i}" data-id="${x[0]}"><b>${x[1]}${pill(x)}</b><span>${x[3]}</span></button></div>`}).join('');
+    return `<section class="course" id="c${i}" ${i===sel?'':'hidden'}><div class="page"><header><div><h2>${d.t}</h2><p>${k===today?`${d.s} · ${d.chg?'아픈 곳 맞춤':'강도 '+d.lv}`:fut?`${kd(k)} 미리보기 · 체크는 그날부터`:`${kd(k)} 기록 수정 중`}</p></div><p class="min"><b>${min}</b>분</p></header>
      <div class="exs">${li}</div>
-     <div class="two"><button class="fill go" data-i="${i}">그림 보며 시작</button>${fut?'<span class="line off">완료는 그날부터</span>':`<button class="line all" data-k="${k}">${d.x.every(x=>done.includes(x[0]))?'모두 해제':'모두 완료'}</button>`}</div><p class="nx">↑ 위로 밀면 참고 영상 · 안내</p></div>
-     <div class="page">${d.tip?`<aside class="hand"><h3>손가락 마디 보호</h3><p>${d.tip}</p></aside>`:''}
-     <div class="yt"><h3>유튜브에서 자세 찾아보기</h3>${d.q.map(q=>`<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener">${q}<span aria-hidden="true">↗</span></a>`).join('')}</div>
+     <div class="two"><button class="fill go" data-i="${i}">그림 보며 시작</button>${fut?'<span class="line off">완료는 그날부터</span>':`<button class="line all" data-k="${k}">${d.x.every(x=>done.includes(x[0]))?'모두 해제':'모두 완료'}</button>`}</div><p class="nx">↑ 위로 밀면 아픈 곳 설정 · 안내</p></div>
+     <div class="page">${painCard()}${d.tip?`<aside class="hand"><h3>손가락 마디 보호</h3><p>${d.tip}</p></aside>`:''}<p class="nx">↑ 위로 밀면 참고 영상</p></div>
+     <div class="page"><div class="yt"><h3>유튜브에서 자세 찾아보기</h3>${d.q.map(q=>`<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener">${q}<span aria-hidden="true">↗</span></a>`).join('')}</div>
      <footer>각 세트는 2회 정도 더 할 수 있을 때 멈춥니다(RIR 2). 날카로운 통증이 있으면 그 종목은 건너뛰세요.<br>${VER}${CANINST?'<button class="line iMore">앱 설치 방법 보기</button>':''}</footer></div></section>`}).join('');
   $('#week').innerHTML=DAYS.map((d,i)=>{const k=dateOf(i),done=(H[k]||{done:[]}).done,min=d.x.reduce((t,x)=>t+x[4],0);
-    const nx=DAYS[i+1];return `<li class="page${k===today?' now':''}"><div class="card"><button class="wd" data-i="${i}"><b>${d.d}</b><span><strong>${d.t}${k===today?'<i>오늘</i>':''}</strong>${d.s}</span><em>${min}분<br>${k>today?'예정':pct(k)+'%'}</em></button>${d.x.map(x=>`<button class="open${done.includes(x[0])?' ok':''}" data-i="${i}" data-id="${x[0]}"><b>${x[1]}</b><span>${x[3]}</span></button>`).join('')}<button class="fill go" data-i="${i}">그림 보며 시작하기</button></div><p class="nx">${nx?`↑ 위로 밀면 ${nx.d}요일 ${nx.t}`:'이번 주 마지막 코스예요'}</p></li>`}).join('');
+    const nx=DAYS[i+1];return `<li class="page${k===today?' now':''}"><div class="card"><button class="wd" data-i="${i}"><b>${d.d}</b><span><strong>${d.t}${k===today?'<i>오늘</i>':''}</strong>${d.s}</span><em>${min}분<br>${k>today?'예정':pct(k)+'%'}</em></button>${d.x.map(x=>`<button class="open${done.includes(x[0])?' ok':''}" data-i="${i}" data-id="${x[0]}"><b>${x[1]}${pill(x)}</b><span>${x[3]}</span></button>`).join('')}<button class="fill go" data-i="${i}">그림 보며 시작하기</button></div><p class="nx">${nx?`↑ 위로 밀면 ${nx.d}요일 ${nx.t}`:'이번 주 마지막 코스예요'}</p></li>`}).join('');
   $('#dateTop').textContent=parse(today).toLocaleDateString('ko-KR',{month:'long',day:'numeric',weekday:'long'});
 }
 function toggle(k,id,on){if(k>today){toast('아직 오지 않은 날은 체크할 수 없어요.');renderDays();return}
@@ -772,7 +822,7 @@ const arm={};function twice(b,msg,fn){const t=b.textContent;if(arm[b.id]){clearT
 let layer=false;
 function layerOn(){if(OWN&&!layer){layer=true;history.pushState({l:1},'')}}
 function layerOff(){if(layer){layer=false;history.back()}}
-addEventListener('popstate',()=>{if(!layer)return;layer=false;if(!$('#modal').hidden)closeGuide();else if(!$('#planw').hidden)planClose();else if(!$('#wtw').hidden)wClose();else full(false)});
+addEventListener('popstate',()=>{if(!layer)return;layer=false;if(!$('#modal').hidden)closeGuide();else if(!$('#planw').hidden)planClose();else if(!$('#wtw').hidden)wClose();else if(!$('#painw').hidden)painClose();else full(false)});
 
 /* --- 체중 기록 (이 폰에만 저장) --- */
 const WKEY='cal_weight_v1',r1=n=>Math.round(n*10)/10,num=v=>{const n=parseFloat(String(v).replace(',','.'));return Number.isFinite(n)?r1(n):NaN};
@@ -818,7 +868,7 @@ function wLive(){const r=wRead(),t=r.m?r.m[1]:r.e,m=$('#wMsg');m.hidden=!t;m.tex
 
 /* --- 내 플랜 화면 --- */
 function setPlan(p){PLAN=p;try{p?localStorage.setItem(PKEY,JSON.stringify(p)):localStorage.removeItem(PKEY)}catch(e){toast('이 브라우저에서는 플랜을 저장할 수 없어요.')}
-  DAYS=p?buildDays(p):BASE;T.alt={};renderDays();renderMil();renderStats();tDay(sel);goDay(dow(parse(today)),false)}
+  setDays();T.alt={};renderDays();renderMil();renderStats();tDay(sel);goDay(dow(parse(today)),false)}
 const planInfo=()=>{if(!PLAN)return null;const s=parse(PLAN.start),ks=Array.from({length:PLAN.days},(_,i)=>ymd(addD(s,i))),n=ks.indexOf(today)+1,ok=ks.filter(OK).length;return {ks,n,ok,end:today>ks[ks.length-1],left:ks.filter(k=>k>=today&&!OK(k)).length}};
 const kgLeft=()=>{if(!WT||WT.goal==null)return '';const a=wSeries(),f=a[0][1],w=a[a.length-1][1],hit=WT.goal<f?w<=WT.goal:w>=WT.goal;return `<p class="kgl">${Math.abs(w-WT.goal)<.1||hit&&f!==w?'목표 체중에 도달했어요':`지금 ${w}kg · 목표까지 <b>${r1(Math.abs(w-WT.goal))}kg</b>`}</p>`};
 function renderPlan(){const i=planInfo(),b=$('#planTop b');$('#planTop span').textContent=`연속 ${streak()}일`;
@@ -841,9 +891,9 @@ function planDraw(){$('#planSheet').scrollTop=0;$('#planN').textContent=`${pStep
   const ck=(k,n,h)=>`<label class="tg"><input type="checkbox" id="c_${k}" data-ck="${k}" ${D[k]?'checked':''}><span><b>${n}</b>${h}</span></label>`;
   let h='';
   if(pStep===0)h=`<div class="gl">${Object.keys(GOALS).map(g=>`<button data-goal="${g}" aria-pressed="${g===D.goal}"><b>${GOALS[g][0]}</b><span>${GOALS[g][1]}</span></button>`).join('')}</div>`;
-  if(pStep===1)h=`<p class="sub">쉬지 않고 바른 자세로 할 수 있는 최대 개수예요. 0개여도 괜찮아요.</p>${st('push','푸쉬업',50,'무릎을 대지 않고')}${st('pull','턱걸이',20,'턱이 봉 위로 올라오게')}${ck('bar','철봉이 있어요','없으면 바닥 운동으로 바꿔요')}${ck('dip','평행봉이나 낮은 봉이 있어요','딥스와 인버티드 로우에 써요')}${ck('hand','손가락·손목이 불편해요','부담이 적은 동작을 먼저 보여줘요')}`;
+  if(pStep===1)h=`<p class="sub">쉬지 않고 바른 자세로 할 수 있는 최대 개수예요. 0개여도 괜찮아요.</p>${st('push','푸쉬업',50,'무릎을 대지 않고')}${st('pull','턱걸이',20,'턱이 봉 위로 올라오게')}${ck('bar','철봉이 있어요','없으면 바닥 운동으로 바꿔요')}${ck('dip','평행봉이나 낮은 봉이 있어요','딥스와 인버티드 로우에 써요')}<p class="sub">아픈 곳은 운동 탭에서 위로 한 번 밀면 고를 수 있어요. 지금: <b>${painText()}</b></p>`;
   if(pStep===2)h=`<p class="sub">넣지 않아도 됩니다. 넣으면 목표 체중까지 남은 kg을 플랜과 함께 보여줘요.</p>${wFields('p',D.bh,D.bk,D.bg,D.ba)}<p class="wm" id="pMsg" hidden></p><p class="sub">이 폰에만 저장돼요. 임신 중이거나, 지병이 있거나, 섭식 문제로 치료받은 적이 있다면 목표를 정하기 전에 의료진과 상의하세요.</p>`;
-  if(pStep===3){const q={...D,start:today},ds=buildDays(q);h=`<div class="seg dy">${[10,20,30].map(n=>`<button data-dy="${n}" aria-pressed="${n===D.days}">${n}일</button>`).join('')}</div><p class="sub">${D.days===10?'습관 만들기에 좋아요.':D.days===20?'몸이 동작에 익숙해지는 기간이에요.':'늘어난 개수를 확인하기 좋은 기간이에요.'} 하루 항목의 절반 이상을 하면 성공입니다.</p><h3>이렇게 바뀌어요</h3><ul class="pv">${ds.map(d=>`<li><b>${d.d}</b><span><strong>${d.t}</strong>${d.x.filter(x=>x[0]!=='warm'&&x[0]!=='cool').map(x=>x[1].replace(/ \(.*/,'')).join(', ')}</span><em>${d.x.reduce((s,x)=>s+x[4],0)}분</em></li>`).join('')}</ul><p class="sub">통증이 있거나 치료 중인 곳이 있으면 시작 전에 의료진과 상의하세요. 운동만으로 체중이나 체형 변화를 약속하지는 않습니다.</p>`}
+  if(pStep===3){const q={...D,start:today},ds=buildDays(q).map(d=>adapt(d,tier(q)));h=`<div class="seg dy">${[10,20,30].map(n=>`<button data-dy="${n}" aria-pressed="${n===D.days}">${n}일</button>`).join('')}</div><p class="sub">${D.days===10?'습관 만들기에 좋아요.':D.days===20?'몸이 동작에 익숙해지는 기간이에요.':'늘어난 개수를 확인하기 좋은 기간이에요.'} 하루 항목의 절반 이상을 하면 성공입니다.</p><h3>이렇게 바뀌어요</h3><ul class="pv">${ds.map(d=>`<li><b>${d.d}</b><span><strong>${d.t}</strong>${d.x.filter(x=>x[0]!=='warm'&&x[0]!=='cool').map(x=>x[1].replace(/ \(.*/,'')).join(', ')}</span><em>${d.x.reduce((s,x)=>s+x[4],0)}분</em></li>`).join('')}</ul><p class="sub">통증이 있거나 치료 중인 곳이 있으면 시작 전에 의료진과 상의하세요. 운동만으로 체중이나 체형 변화를 약속하지는 않습니다.</p>`}
   $('#planB').innerHTML=h;$('#planPrev').hidden=pStep===0;$('#planNext').textContent=pStep<3?'다음':planKeep()?'이어서 바꾸기':'오늘부터 시작';$('#planNext').disabled=false;if(pStep===2)pLive()}
 // 세 칸이 모두 비면 건너뛰기, 잘못된 값이 있으면 넘어가지 않는다
 const pEmpty=()=>![D.bh,D.bk,D.bg].some(v=>String(v).trim());
@@ -858,7 +908,7 @@ function showAnim(k){mAn=ANIMS[k];$$('#mTabs button').forEach(b=>b.setAttribute(
   $('#mName').textContent=mAn.n;$('#mMus').textContent=mAn.m;
   $('#mSteps').innerHTML=mAn.steps.map((s,n)=>`<li><button data-n="${n}"><b>${s.n}</b><span>${s.c}</span><em>${s.b}</em></button></li>`).join('');
   $('#mInfo').innerHTML=[['지지물',mAn.sp],['시작 자세',mAn.st],['핵심 지점',mAn.pk],['움직임 경로',mAn.tr],['흔한 실수',mAn.bad],['쉽게 · 대체',mAn.ez]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
-  $('#mHand').textContent=mAn.fn;$('#mHand').parentNode.hidden=!!PLAN&&!PLAN.hand;$('#trLg').hidden=!mAn.trace;
+  $('#mHand').textContent=mAn.fn;$('#mHand').parentNode.hidden=!!PLAN&&!hurt('hand');$('#trLg').hidden=!mAn.trace;
   stage.onstep=n=>{$('#mPhase').textContent=mAn.steps[n].n;$('#mBreath').textContent=mAn.steps[n].b;$$('#mSteps li').forEach((l,q)=>l.classList.toggle('on',q===n))};
   stage.ontime=r=>{$('#mSeek').value=r*1000};
   stage.load(mAn);setPlay(true)}
@@ -989,8 +1039,29 @@ $('#wtw').addEventListener('input',wLive);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#wtw').hidden)wClose()});
 
 /* --- 밀리터리 화면 --- */
+/* --- 아픈 곳 화면 --- */
+let PD={},painNext=null;
+function painOpen(next){if(T.on){toast('진행 중인 타이머를 끝낸 뒤 바꿀 수 있어요.');return}
+  PD={...PAIN};painNext=next||null;layerOn();$('#painw').hidden=false;$('#painSheet').scrollTop=0;painDraw();$('#painX').focus()}
+function painDraw(){$('#painB').innerHTML=Object.keys(AREA).map(k=>`<div class="pr"><b id="pl_${k}">${AREA[k]}</b><div class="seg" role="group" aria-labelledby="pl_${k}">${['괜찮음','조금 불편','많이 아픔'].map((t,i)=>`<button data-pk="${k}" data-pv="${i}" aria-pressed="${(PD[k]||0)===i}">${t}</button>`).join('')}</div></div>`).join('');
+  const v=Object.values(PD),m=$('#painM');m.className='wm '+(v.includes(2)?'w':'o');m.textContent=v.includes(2)?'많이 아픈 곳은 쓰는 운동을 모두 빼고 짧게 구성해요. 붓거나 저리거나, 쉬어도 아프거나, 다친 직후라면 운동하지 말고 진료를 받으세요.':v.includes(1)?'부담되는 동작을 다른 동작으로 바꿔요. 바꾼 뒤에도 아프면 바로 멈추세요.':'아픈 곳이 없으면 그대로 저장하세요.';
+  $('#painGo').textContent=painNext?'저장하고 시작':'저장'}
+function painClose(){layerOff();$('#painw').hidden=true}
+function setPain(p,quiet){PAIN=p;painAsked=true;try{localStorage.setItem(NKEY,JSON.stringify(p))}catch(e){}
+  setDays();T.alt={};const y=$('#courses').scrollTop;renderDays();$('#courses').scrollTop=y;renderMil();renderStats();markDay();if(!T.on){T.restA=0;tOpts();tReset()}
+  if(!quiet)toast(painList().length?'아픈 곳에 맞춰 운동을 바꿨어요.':'저장했어요.')}
+// 처음 시작할 때 한 번만 묻는다
+const askPain=f=>{if(painAsked||T.on)f();else painOpen(f)};
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+  if(b=q('[data-pk]')){const v=+b.dataset.pv;if(v)PD[b.dataset.pk]=v;else delete PD[b.dataset.pk];painDraw();const n=document.querySelector(`[data-pk="${b.dataset.pk}"][data-pv="${v}"]`);n&&n.focus({preventScroll:true})}
+  else if(q('.painB'))painOpen();
+  else if(q('#painX')||e.target.id==='painw')painClose();
+  else if(q('#painGo')){const f=painNext;painClose();setPain({...PD});if(f)f()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#painw').hidden)painClose()});
+const painCard=()=>`<div class="card pc"><p><b>아픈 곳</b>${painText()}</p><button class="line painB">설정</button></div>`;
+
 let mSel=mNext()||28;const TH={};
-function thumb(k){if(TH[k])return TH[k];const c=document.createElement('canvas');c.getBoundingClientRect=()=>({width:112,height:96});const s=new Stage(c),a=ANIMS[k];s.mg=12;s.load(a);s.path=[];s.seek(a.steps[0].t+(a.steps[1]?a.steps[1].t:0)-.001);return TH[k]=c.toDataURL()}
+function thumb(k){if(TH[k])return TH[k];const c=document.createElement('canvas');c.getBoundingClientRect=()=>({width:112,height:96});const s=new Stage(c),a=ANIMS[k];s.mg=26;s.load(a);s.path=[];s.seek(a.steps[0].t+(a.steps[1]?a.steps[1].t:0)-.001);return TH[k]=c.toDataURL()}
 function renderMil(){const nx=mNext(),n=mCount(),d=milDay(mSel),r=(M.done[mSel]||{ids:[]}).ids,lock=nx&&mSel>nx,min=d.x.reduce((s,x)=>s+x[4],0),v=$('#mil'),y=v.scrollTop;
   const td=(MD[today]||[])[0];
   const msg=!nx?'28일을 모두 마쳤어요. 수준을 한 단계 올려 다시 해 보세요.':td?`오늘 ${td}일차를 끝냈어요. 다음은 내일 하는 것이 좋아요.`:pct(today)>=50?'오늘은 운동 탭 코스를 이미 했어요. 몸이 무거우면 내일 이어 가세요.':n?'하루 쉬어도 괜찮아요. 멈춘 곳부터 이어집니다.':'하루를 끝내면 다음 날이 열립니다.';
@@ -999,17 +1070,17 @@ function renderMil(){const nx=mNext(),n=mCount(),d=milDay(mSel),r=(M.done[mSel]|
    <div class="mg">${Array.from({length:28},(_,i)=>{const q=i+1,e=milDay(q),ok=mOK(q),c=ok?'ok':q===nx?'now':nx&&q>nx?'lock':'';return `<button class="mc ${c}${e.rec?' rec':''}" data-md="${q}" aria-label="${q}일차 ${e.t}${e.rec?', 가벼운 날':''}, ${ok?'완료':q===nx?'오늘 할 차례':nx&&q>nx?'잠김, 미리보기':'미완료'}"><img src="${thumb(e.main)}" alt=""><b>${ok?'✓':q}</b></button>`}).join('')}</div>
    <p class="wm mmsg">${msg}</p>
    ${nx?`<button class="fill mStart" data-md="${nx}">${nx}일차 시작</button>`:'<button class="fill" id="mAgain">1일차부터 다시 하기</button>'}<p class="nx">↑ 위로 밀면 ${mSel}일차 운동 목록</p></div>
-  <div class="page"><div class="course"><header><div><h2>${d.d} · ${d.t}</h2><p>${lock?`미리보기 · ${mSel-1}일차까지 끝내면 열려요`:d.s}</p></div><p class="min"><b>${min}</b>분</p></header>
-   <div class="exs">${d.x.map(x=>{const on=r.includes(x[0]);return `<div class="ex${on?' done':''}"><label><input type="checkbox" data-mx="${x[0]}" ${on?'checked':''} ${lock?'disabled':''} aria-label="${x[1]} 완료"><span class="box" aria-hidden="true"></span></label><button class="open" data-mo="${x[0]}"><b>${x[1]}</b><span>${x[3]}</span></button></div>`}).join('')}</div>
+  <div class="page"><div class="course"><header><div><h2>${d.d} · ${d.t}</h2><p>${lock?`미리보기 · ${mSel-1}일차까지 끝내면 열려요`:d.s+(d.chg?' · 아픈 곳 맞춤':'')}</p></div><p class="min"><b>${min}</b>분</p></header>
+   <div class="exs">${d.x.map(x=>{const on=r.includes(x[0]);return `<div class="ex${on?' done':''}"><label><input type="checkbox" data-mx="${x[0]}" ${on?'checked':''} ${lock?'disabled':''} aria-label="${x[1]} 완료"><span class="box" aria-hidden="true"></span></label><button class="open" data-mo="${x[0]}"><b>${x[1]}${pill(x)}</b><span>${x[3]}</span></button></div>`}).join('')}</div>
    <div class="two"><button class="fill mStart" data-md="${mSel}" ${lock?'disabled':''}>그림 보며 시작</button><button class="line mAll" ${lock?'disabled':''}>${d.x.every(x=>r.includes(x[0]))?'모두 해제':'모두 완료'}</button></div></div><p class="nx">↑ 위로 밀면 내 수준</p></div>
   <div class="page"><div class="card"><h2>내 수준</h2><p class="sub">쉬지 않고 할 수 있는 푸쉬업 개수로 고르세요. 횟수가 여기에 맞춰집니다.</p><div class="seg lv4">${MLV.map((t,i)=>`<button data-lv="${i}" aria-pressed="${i===mLv()}">${t}</button>`).join('')}</div>
-   <label class="tg"><input type="checkbox" id="mHd" ${mHand()?'checked':''}><span><b>손가락·손목이 불편해요</b>손바닥 플랭크를 팔꿈치 버티기로, 푸쉬업을 의자 푸쉬업으로 바꿔요</span></label></div><p class="nx">↑ 위로 밀면 안내</p></div>
+   </div>${painCard()}<p class="nx">↑ 위로 밀면 안내</p></div>
   <div class="page"><div class="card"><h2>안내</h2><p class="sub">하루에 하나씩 차례로 열리고 7일마다 가벼운 날이 있어요. 대표 운동은 날마다 바뀌고, 하체·등·복부 보조 운동이 함께 나옵니다. 주가 바뀔 때마다 횟수가 조금씩 늘어요.</p><p class="sub">그날 항목을 절반 이상 하면 완료입니다. 어지럽거나 날카로운 통증이 있으면 바로 멈추세요.</p><button class="line" id="mReset">밀리터리 기록만 지우기</button></div></div>`;
   v.scrollTop=y}
 const mPage=(i,s)=>toPage($('#mil'),i,s);
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
   if(b=q('.mStart')){const n=+b.dataset.md;if(T.on&&T.mil!==n){toast('진행 중인 타이머가 있어요. 처음으로를 누른 뒤 바꿔 주세요.');tab('timer');return}
-    if(!T.on){mSel=n;renderMil();T.mode='course';T.alt={};T.mil=n;tOpts();tReset()}tab('timer')}
+    askPain(()=>{if(!T.on){mSel=n;renderMil();T.mode='course';T.alt={};T.mil=n;tOpts();tReset()}tab('timer')})}
   else if(b=q('.mc')){mSel=+b.dataset.md;renderMil();mPage(1,true)}
   else if(q('.mSet'))mPage(2,true);
   else if(b=q('[data-mo]')){const it=milDay(mSel).x.find(x=>x[0]===b.dataset.mo);openItem(it,b)}
@@ -1019,8 +1090,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
   else if(q('#mAgain')){if(M.lv==null)M.lv=mLv();mClear()}});
 function mFresh(){renderMil();if(T.mil!=null&&!T.on)tReset()}
 function mClear(){if(T.on&&T.mil!=null){toast('진행 중인 타이머를 끝낸 뒤 지울 수 있어요.');return}M.done={};mSel=1;saveM();renderMil();renderStats();mPage(0);toast('1일차부터 다시 시작해요.')}
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.mx){const s=new Set((M.done[mSel]||{ids:[]}).ids);t.checked?s.add(t.dataset.mx):s.delete(t.dataset.mx);milPut(mSel,[...s])}
-  if(t.id==='mHd'){if(T.on&&T.mil!=null){t.checked=!t.checked;toast('진행 중인 타이머를 끝낸 뒤 바꿀 수 있어요.');return}M.hand=t.checked;saveM();mFresh()}});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.mx){const s=new Set((M.done[mSel]||{ids:[]}).ids);t.checked?s.add(t.dataset.mx):s.delete(t.dataset.mx);milPut(mSel,[...s])}});
 
 /* ===== 8. 이벤트 ===== */
 // 좌우로 밀면 탭, 위아래로 밀면 한 쪽씩
@@ -1044,7 +1114,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
   else if(b=q('.wd')){pick(+b.dataset.i);tab('workout')}
   else if(b=q('.open[data-i]'))openGuide(+b.dataset.i,b.dataset.id,b);
   else if(b=q('.all')){const k=b.dataset.k,ids=DAYS[dow(parse(k))].x.map(x=>x[0]);const dn=(H[k]||{done:[]}).done;put(k,ids.every(i=>dn.includes(i))?[]:ids);save();renderDays()}
-  else if(b=q('.go')){const i=+b.dataset.i;if(!T.on){sel=i;renderDays();T.mode='course';tDay(i)}else if(T.mil!=null||T.day!==i||T.mode!=='course')toast('진행 중인 타이머가 있어요. 처음으로를 누른 뒤 바꿔 주세요.');tab('timer')}
+  else if(b=q('.go')){const i=+b.dataset.i;askPain(()=>{if(!T.on){sel=i;renderDays();T.mode='course';tDay(i)}else if(T.mil!=null||T.day!==i||T.mode!=='course')toast('진행 중인 타이머가 있어요. 처음으로를 누른 뒤 바꿔 주세요.');tab('timer')})}
   else if(b=q('#tDays button'))tDay(+b.dataset.i)
   else if(b=q('.cal button,.col')){statDay=b.dataset.k;renderStats();per('d')}
   else if(b=q('#per button')){if(b.dataset.p==='d')statDay=today;renderStats();per(b.dataset.p)}
@@ -1077,9 +1147,9 @@ $('#tGo').onclick=tMain;$('#tReset').onclick=()=>{full(false);tReset()};$('#tSki
 $('#tMin').onclick=()=>full(false);$('#tMax').onclick=()=>full(true);
 $('#bSample').onclick=sample;
 $('#bUnsample').onclick=()=>{for(const k in H)if(H[k].sample)delete H[k];save();renderDays();renderStats();toast('샘플만 지웠어요.')};
-$('#bReset').onclick=e=>twice(e.target,'한 번 더 누르면 모두 삭제',()=>{H={};save();WT=null;saveW();if(!T.on)setPlan(null);M={lv:null,hand:null,done:{}};mSel=1;saveM();renderMil();renderDays();renderStats();toast('운동 기록, 밀리터리, 플랜, 체중을 모두 지웠어요.')});
-$('#bOut').onclick=async()=>{const t=JSON.stringify({h:H,plan:PLAN,weight:WT,mil:M});try{await navigator.clipboard.writeText(t);toast('백업을 복사했어요. 메모 앱에 붙여 넣어 두세요.')}catch(e){$('#bText').value=t;toast('아래 칸의 내용을 복사해 두세요.')}};
-$('#bIn').onclick=()=>{let o,pl=null,wt=null,ml=null;try{const j=JSON.parse($('#bText').value);o=clean(j&&j.h?j.h:j);pl=okPlan(j&&j.plan);wt=okW(j&&j.weight);ml=okM(j&&j.mil);if(ml&&!Object.keys(ml.done).length)ml=null}catch(e){o={}}const n=Object.keys(o).length;if(!n&&!pl&&!wt&&!ml){toast('백업 내용을 아래 칸에 먼저 붙여 넣으세요.');return}H=Object.assign(H,o);save();$('#bText').value='';if(pl&&!T.on)setPlan(pl);if(wt){WT={...wt,log:{...(WT?WT.log:{}),...wt.log}};saveW()}if(ml&&!(T.on&&T.mil!=null)){M={lv:ml.lv??M.lv,hand:ml.hand??M.hand,done:{...M.done,...ml.done}};mSel=mNext()||28;saveM();renderMil()}renderDays();renderStats();toast(n+'일 기록'+(ml?', 밀리터리':'')+(pl?', 플랜':'')+(wt?', 체중':'')+'을 불러왔어요.')};
+$('#bReset').onclick=e=>twice(e.target,'한 번 더 누르면 모두 삭제',()=>{H={};save();WT=null;saveW();if(!T.on){setPain({},true);painAsked=false;try{localStorage.removeItem(NKEY)}catch(e){}setPlan(null)}M={lv:null,hand:null,done:{}};mSel=1;saveM();renderMil();renderDays();renderStats();toast('운동 기록, 밀리터리, 플랜, 체중, 아픈 곳을 모두 지웠어요.')});
+$('#bOut').onclick=async()=>{const t=JSON.stringify({h:H,plan:PLAN,weight:WT,mil:M,pain:painAsked?PAIN:null});try{await navigator.clipboard.writeText(t);toast('백업을 복사했어요. 메모 앱에 붙여 넣어 두세요.')}catch(e){$('#bText').value=t;toast('아래 칸의 내용을 복사해 두세요.')}};
+$('#bIn').onclick=()=>{let o,pl=null,wt=null,ml=null,pn=null;try{const j=JSON.parse($('#bText').value);o=clean(j&&j.h?j.h:j);pl=okPlan(j&&j.plan);wt=okW(j&&j.weight);ml=okM(j&&j.mil);pn=okN(j&&j.pain);if(ml&&!Object.keys(ml.done).length)ml=null}catch(e){o={}}const n=Object.keys(o).length;if(!n&&!pl&&!wt&&!ml&&!pn){toast('백업 내용을 아래 칸에 먼저 붙여 넣으세요.');return}H=Object.assign(H,o);save();$('#bText').value='';if(pn&&!T.on)setPain(pn,true);if(pl&&!T.on)setPlan(pl);if(wt){WT={...wt,log:{...(WT?WT.log:{}),...wt.log}};saveW()}if(ml&&!(T.on&&T.mil!=null)){M={lv:ml.lv??M.lv,hand:ml.hand??M.hand,done:{...M.done,...ml.done}};mSel=mNext()||28;saveM();renderMil()}renderDays();renderStats();toast(n+'일 기록'+(ml?', 밀리터리':'')+(pl?', 플랜':'')+(wt?', 체중':'')+'을 불러왔어요.')};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)return;const n=ymd(new Date());if(n!==today){today=n;sel=dow(parse(n));statDay=n;setCal();renderDays();renderStats();if(!T.on&&T.mil==null)tDay(sel);else tOpts();renderMil()}tTick();if(T.run)wakeOn();if(ac&&ac.state!=='running')ac.resume().catch(()=>{})});
 addEventListener('storage',e=>{if(e.key===KEY){H=load();renderDays();renderStats()}if(e.key===MKEY){try{M=okM(JSON.parse(e.newValue||'null'))||{lv:null,hand:null,done:{}}}catch(x){}mDates();renderMil();renderStats()}});
 
